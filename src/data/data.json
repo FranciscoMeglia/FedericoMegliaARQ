@@ -1,0 +1,41 @@
+{
+  "projects": [
+    {
+      "title": "Viviendas Martinez",
+      "desc": "Después de un cuatrimestre de mucho trabajo, entrega y aprendizaje, comparto este proyecto desarrollado en el marco de mi segundo año en la facultad de arquitectura, diseño y urbanismo (FADU). Desde el comienzo, el proyecto se planteó como una exploración de lo “sistémico” en la arquitectura, abordando la estructura como orden y desarrollando un lenguaje claro a partir del trabajo con los elementos constructivos. Esta búsqueda se materializa en un conjunto de tres viviendas en Martínez (San Isidro), articuladas a través de una estructura metálica modular que define tanto el sistema constructivo como la organización espacial. Un proyecto que deja mucho aprendizaje y reafirma las ganas de seguir proyectando y pensando arquitectura. Agradecimiento especial a mis docentes que acompañaron siempre en el proceso.",
+      "imgsPaths": [
+        "/src/assets/image 2.png",
+        "/src/assets/image 2.png",
+        "/src/assets/image 2.png"
+      ]
+    },
+    {
+      "title": "Viviendas Martinez",
+      "desc": "Después de un cuatrimestre de mucho trabajo, entrega y aprendizaje, comparto este proyecto desarrollado en el marco de mi segundo año en la facultad de arquitectura, diseño y urbanismo (FADU). Desde el comienzo, el proyecto se planteó como una exploración de lo “sistémico” en la arquitectura, abordando la estructura como orden y desarrollando un lenguaje claro a partir del trabajo con los elementos constructivos. Esta búsqueda se materializa en un conjunto de tres viviendas en Martínez (San Isidro), articuladas a través de una estructura metálica modular que define tanto el sistema constructivo como la organización espacial. Un proyecto que deja mucho aprendizaje y reafirma las ganas de seguir proyectando y pensando arquitectura. Agradecimiento especial a mis docentes que acompañaron siempre en el proceso.",
+      "imgsPaths": [
+        "/src/assets/image 2.png",
+        "/src/assets/image 2.png",
+        "/src/assets/image 2.png"
+      ]
+    },
+    {
+      "title": "Viviendas Martinez",
+      "desc": "Después de un cuatrimestre de mucho trabajo, entrega y aprendizaje, comparto este proyecto desarrollado en el marco de mi segundo año en la facultad de arquitectura, diseño y urbanismo (FADU). Desde el comienzo, el proyecto se planteó como una exploración de lo “sistémico” en la arquitectura, abordando la estructura como orden y desarrollando un lenguaje claro a partir del trabajo con los elementos constructivos. Esta búsqueda se materializa en un conjunto de tres viviendas en Martínez (San Isidro), articuladas a través de una estructura metálica modular que define tanto el sistema constructivo como la organización espacial. Un proyecto que deja mucho aprendizaje y reafirma las ganas de seguir proyectando y pensando arquitectura. Agradecimiento especial a mis docentes que acompañaron siempre en el proceso.",
+      "imgsPaths": [
+        "/src/assets/image 2.png",
+        "/src/assets/image 2.png",
+        "/src/assets/image 2.png"
+      ]
+    },
+    {
+      "title": "Viviendas Martinez",
+      "desc": "Después de un cuatrimestre de mucho trabajo, entrega y aprendizaje, comparto este proyecto desarrollado en el marco de mi segundo año en la facultad de arquitectura, diseño y urbanismo (FADU). Desde el comienzo, el proyecto se planteó como una exploración de lo “sistémico” en la arquitectura, abordando la estructura como orden y desarrollando un lenguaje claro a partir del trabajo con los elementos constructivos. Esta búsqueda se materializa en un conjunto de tres viviendas en Martínez (San Isidro), articuladas a través de una estructura metálica modular que define tanto el sistema constructivo como la organización espacial. Un proyecto que deja mucho aprendizaje y reafirma las ganas de seguir proyectando y pensando arquitectura. Agradecimiento especial a mis docentes que acompañaron siempre en el proceso.",
+      "imgsPaths": [
+        "/src/assets/image 2.png",
+        "/src/assets/image 2.png",
+        "/src/assets/image 2.png"
+      ]
+    }
+  ],
+  "filosofyImgsPaths": ["dadada", "adadads", "adada"]
+}
